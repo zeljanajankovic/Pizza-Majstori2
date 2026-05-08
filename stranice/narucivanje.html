@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naručivanje</title>
+    <link rel="icon" href="../slike/slika-removebg-preview.png">
+</head>
+<body style="background-color: #FFD580;">
+<header style="background-color: orangered; display: flex;">
+  <div>
+    <img src="../slike/logopng.png" alt="Logo pizzerije Pizza Majstori" height="100px" width="100px">
+  </div>
+  <div style="text-align: center; flex: 1;">
+  <h1>Pizza Majstori</h1>
+   <a href="../index.html">Početna</a> 
+   <a href="ponuda.html">Ponuda</a>  
+   <a href="narucivanje.html">Naručivanje</a> 
+   <a href="onama.html">O nama</a> 
+    <a href="kontakt.html">Kontakt</a>
+</div>
+</header>
+
+  <h1 style="text-align: center;">Poruči pizzu</h1>
+<br>
+<hr>
+
+<img src="../slike/slika-removebg-preview.png" alt="Maskota pizzerije Pizza Majstori" style="right: 15%; position: absolute; width: 300px; height: 300px;">
+<img src="../slike/slika-removebg-preview.png" alt="Maskota pizzerije Pizza Majstori" style="left: 15%; position: absolute; width: 300px; height: 300px;">
+<form style="text-align: center;">
+
+  <label for="imeiprezime">Ime i prezime:</label><br>
+  <input type="text" name="ime_prezime" id="imeiprezime" required><br><br>
+
+  <label for="adresa">Adresa:</label><br>
+  <input type="text" name="adresa" id="adresa" required><br><br>
+
+  <label>Dostava:</label><br>
+
+  <input type="radio" name="dostava" value="da" id="dostava-da">
+  <label for="dostava-da">Da</label>
+
+  <input type="radio" name="dostava" value="ne" id="dostava-ne">
+  <label for="dostava-ne">Ne</label>
+
+  <br><br>
+
+  <label for="velicina">Veličina pizze:</label><br>
+  <select name="velicina" id="velicina">
+    <option value="30">30 cm</option>
+    <option value="32">32 cm</option>
+    <option value="45">45 cm</option>
+  </select>
+
+  <br><br>
+
+  <label for="pizza">Izaberi picu:</label><br>
+  <select name="pizza" id="pizza">
+    <option value="margarita" selected>Margarita</option>
+    <option value="capricciosa">Capricciosa</option>
+    <option value="quattro">Quattro Formaggi</option>
+    <option value="vegetariana">Vegetariana</option>
+    <option value="diavola">Diavola</option>
+    <option value="domacica">Domaćica</option>
+  </select>
+
+  <br><br>
+
+  <label>Izbaci sastojke (opciono):</label><br>
+
+  <input type="checkbox" name="origano" id="origano">
+  <label for="origano">Origano</label><br>
+
+  <input type="checkbox" name="sampinjoni" id="sampinjoni">
+  <label for="sampinjoni">Šampinjoni</label><br>
+
+  <input type="checkbox" name="ljuta" id="ljuta">
+  <label for="ljuta">Ljuta papričica</label><br>
+
+  <input type="checkbox" name="masline" id="masline">
+  <label for="masline">Masline</label><br>
+
+  <input type="checkbox" name="kecap" id="kecap">
+  <label for="kecap">Kečap</label><br>
+
+  <br>
+
+  <input type="submit" value="Potvrdi narudžbinu">
+  <input type="reset" value="Resetuj">
+
+</form>
+ <br>
+ <footer style="background-color: orangered;">
+  <p style="text-align: center;">© Pizza Majstori 2026</p>
+  <p style="text-align: center;">
+<a href="https://www.facebook.com/">
+ <img src="../ikonice/fb.png" alt="Facebook ikonica" style="width: 32px; height: 32px;">
+ </a>
+ <a href="https://www.instagram.com/?hl=en">
+ <img src="../ikonice/instagram.png" alt="Instagram ikonica" style="width: 32px; height: 32px;  ">
+ </a>
+ <a href="https://www.youtube.com/">
+ <img src="../ikonice/yt.png" alt="Youtube ikonica" style="width: 32px; height: 32px;">
+ </a>
+ </p>
+
+</footer>
+
+    
+</body>
+
+</html>
